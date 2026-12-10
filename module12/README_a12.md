@@ -6,5 +6,5 @@ This assignment adapts the graded clinical-trial analysis to colon cancer using 
 
 ## Data and run notes
 
-- The cohort CSV is downloaded from [Rdatasets](https://vincentarelbundock.github.io/Rdatasets/csv/survival/colon.csv). A network connection is needed on a fresh run.
+- The cohort CSV is downloaded from [Rdatasets](https://vincentarelbundock.github.io/Rdatasets/csv/survival/colon.csv).
 - I used Claude for help with the code. 
